@@ -34,7 +34,7 @@
     "@eslint/js": "^10.0.1",
     "@faker-js/faker": "^10.6.0",
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "allure-commandline": "^2.46.2",
     "allure-playwright": "^3.15.0",
     "dotenv": "^18.0.10",
